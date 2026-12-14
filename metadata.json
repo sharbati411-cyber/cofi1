@@ -1,0 +1,6 @@
+{
+  "name": "نوکتورن — قهوه سرددم کُلد برو",
+  "description": "نمایشگاه تمام‌صفحه قهوه سرددم نوکتورن با طعم‌های نایت برو، کُلد کریم و کارامل داسک و منوی اختصاصی کافه.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
